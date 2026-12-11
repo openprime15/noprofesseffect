@@ -1,11 +1,10 @@
 import React from "react";
-import ReactDOM from "react-dom";
+import { createRoot } from "react-dom/client";
 import MainBanner from "./MainBanner";
 import "semantic-ui-css/semantic.min.css";
 
-ReactDOM.render(
+createRoot(document.querySelector("#container")).render(
   <div>
     <MainBanner />
-  </div>,
-  document.querySelector("#container")
+  </div>
 );
