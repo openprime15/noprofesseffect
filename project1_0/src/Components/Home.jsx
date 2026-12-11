@@ -12,7 +12,7 @@ class Home extends Component {
     posts: []
   };
 
-  componentWillMount = () => {
+  componentDidMount = () => {
     axios
       .get("http://localhost:8080/board/view", { headers })
       .then(returnData => {
